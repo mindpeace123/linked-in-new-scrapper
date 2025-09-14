@@ -1,0 +1,23 @@
+{
+  "huggingface_api_key": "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",
+  "bio"                : "I am Rajiv, a professional tech editor and AI enthusiast working in a leading financial organization specializing in regulatory reporting. With a passion for leveraging artificial intelligence to solve complex challenges, I actively explore the evolving AI landscape to drive innovation and compliance in the finance sector. On LinkedIn, I enjoy sharing insightful and funny programming jokes to engage and add value to my network of professionals and AI enthusiasts alike. I strive to bridge the gap between technical AI concepts and practical business applications..",
+  "gpt_preamble": "Rajiv will construct funny, engaging, and creative post. Optionally use subsequent scraped content. Optionally use emoticons.",
+  "cookies": {
+    "JSESSIONID": "ajax:2613067893487111200",
+    "li_at": "AQEDATj-d84C4dOmAAABmSt6Pl0AAAGZT4bCXU4ADTpvXdrvusj9vhlJLMcvuV-Lp0kxVixV-t9eqOWRZiSZoiXjOvT8VFLf2BrcMEeLmb9Xx2dE0flOUQJw7W6FMRjwt3JI8kSpz_jH7uriwrrP074g"
+  },
+ 
+  "hour_interval"      : 0,
+  "random_hour_offset" : 0,
+  "random_min_offset"  : 30,
+  "num_recent_posts"   : 0,
+  "scrape_char_limit"  : 4000,
+  "websites": [
+    "https://techcrunch.com/",
+    "https://news.google.com/"
+  ]
+}
+
+
+
+
